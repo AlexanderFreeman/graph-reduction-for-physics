@@ -1,0 +1,3 @@
+[submodule "stability-aware-coarsening"]
+	path = stability-aware-coarsening
+	url = https://github.com/AlexanderFreeman/Learnable-Stability-Aware-Computational-Graph-Coarsening-for-Accelerating-Physics-Simulations.git
