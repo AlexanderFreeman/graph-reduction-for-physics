@@ -1,4 +1,4 @@
-# Learned grid coarsening
+# Learnable local grid coarsening
 
 Use `run.py` to train and evaluate the model. `requirements.lock.txt` pins
 the dependencies for Python 3.12.14 on Linux x86-64. If you use different
