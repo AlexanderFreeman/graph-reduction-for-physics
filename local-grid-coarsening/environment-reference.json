@@ -1,0 +1,13 @@
+{
+  "python": "3.12.14",
+  "packages": {
+    "torch": "2.8.0+cpu",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "torch-geometric": "2.8.0.post1",
+    "torch-scatter": "2.1.2+pt28cpu",
+    "trimesh": "5.1.0",
+    "pymetis": "2025.2.2"
+  }
+}
