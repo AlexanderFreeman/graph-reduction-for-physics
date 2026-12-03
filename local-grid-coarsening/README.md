@@ -4,8 +4,7 @@ Use `run.py` to train and evaluate the model. `requirements.lock.txt` pins
 the dependencies for Python 3.12.14 on Linux x86-64. If you use different
 dependency versions, pass `--allow-version-mismatch` before `train` or `eval`.
 
-The ZIP does not include the Brugge data. For the example below, place the
-square-domain dataset at `code/dataset_brugge_100_f64GT.pt`. To use a different
+For the example below, place the square-domain dataset at `code/dataset_brugge_100_f64GT.pt`. To use a different
 dataset, pass `--dataset /path/to/data.pt` before `train` or `eval`. See
 `code/data.py` for the task format.
 
