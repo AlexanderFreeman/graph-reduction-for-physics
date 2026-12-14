@@ -17,7 +17,7 @@ studies/
 
 Each study has its own README with the problem setup and code for reproducing its results. 
 
-## Software
+## Auxiliary software
 
 ### Differentiable Voronoi tessellation
 
