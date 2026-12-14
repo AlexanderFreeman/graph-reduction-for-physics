@@ -5,12 +5,9 @@ Research software and reproducibility materials for accelerating physics simulat
 ## Repository layout
 
 ```text
-studies/
   local-grid-coarsening/
     README.md
     code/
-    experiments/
-    regression/
 	
 .....
 ```
