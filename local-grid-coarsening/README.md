@@ -20,3 +20,22 @@ For a quick check, add `--epochs 1` to the training command. To use the
 hexagonal Brugge domain, pass the path to `brugge_hex.pt` with `--dataset`.
 To train with a proxy graph, use `--context proxy`, set the level sizes with
 `--proxy-sizes`, and set the GNN depth with `--proxy-gnn-layers`.
+
+## Citation
+
+If you use this implementation in your research, please cite our
+[arXiv preprint](https://arxiv.org/abs/2611.41646).
+
+```bibtex
+@misc{ryabov2026local,
+  title         = {Local learnable coarsening of unstructured grids},
+  author        = {Ryabov, Alexander and Naumov, Viacheslav and
+                   Shumilin, Sergei and Yavich, Nikolay and
+                   Ranu, Sayan and Krishnan, N. M. Anoop and
+                   Burnaev, Evgeny and Vanovskiy, Vladimir},
+  year          = {2026},
+  eprint        = {2611.41646},
+  archivePrefix = {arXiv},
+  primaryClass  = {physics.comp-ph}
+}
+```
