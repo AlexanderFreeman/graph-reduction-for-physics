@@ -17,6 +17,21 @@ studies/
 
 Each study has its own README with the problem setup and code for reproducing its results. 
 
+## Software
+
+### Differentiable Voronoi tessellation
+
+`differentiable-voronoi` is a PyTorch package for constructing
+2D Voronoi tessellations and differentiating their geometric quantities with
+respect to the input point coordinates.
+
+```bash
+python -m pip install differentiable-voronoi
+```
+
+[Source code](https://github.com/SergeiShumilin/differentiable-voronoi) ·
+[PyPI](https://pypi.org/project/differentiable-voronoi/) ·
+
 ## Funding
 
-This work is supported by the Russian Science Foundation under grant No. 24-41-02035.
+The study was supported by the Russian Science Foundation Grant No. 24-41-02035.
